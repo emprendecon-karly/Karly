@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karla Araneda | Asesorías Contables & Estrategia Financiera para Empresas</title>
+    
+    <!-- Meta SEO Principal -->
+    <meta name="description" content="¿Buscas orden financiero y tranquilidad tributaria? Karla Araneda ofrece asesoría contable personalizada y estratégica para pymes y empresas en crecimiento en Chile.">
+    <meta name="keywords" content="asesoría contable, contabilidad chile, contador pyme, orden financiero, karla araneda contadora, impuestos chile, consultoría financiera">
+    
+    <!-- Open Graph (Facebook / LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Karla Araneda | Asesorías Contables Premium">
+    <meta property="og:description" content="Tranquilidad, orden y claridad en tus números. El acompañamiento contable que tu empresa necesita.">
+    
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Karla Araneda | Asesorías Contables Premium">
+    <meta name="twitter:description" content="Tranquilidad, orden y claridad en tus números. El acompañamiento contable que tu empresa necesita.">
+
+    <!-- Google Fonts: Cormorant Garamond (Elegante y Premium) y Plus Jakarta Sans (Moderna y legible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Configuración personalizada de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        premiumGold: {
+                            50: '#FCF9F5',
+                            100: '#F5ECE1',
+                            200: '#E7D5C1',
+                            300: '#D5BCA0',
+                            400: '#C29F7C',
+                            500: '#AD835B', // Oro principal satinado para detalles y acentos
+                            600: '#946E49',
+                            700: '#755536',
+                        },
+                        premiumRose: {
+                            50: '#FDF9F8',
+                            100: '#FAF0EE',
+                            200: '#F4DFDC',
+                            300: '#EBCACE', // Rosa palo muy sutil y femenino para balance visual
+                            400: '#D89BA3',
+                        },
+                        premiumDark: '#1E1E1E', // Reemplaza negros planos por un tono profundo y distinguido
+                        premiumGray: {
+                            50: '#FAFAFA',
+                            100: '#F5F5F5',
+                            200: '#EEEEEE',
+                            300: '#E0E0E0',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Estilos personalizados para efectos premium */
+        .glassmorphism {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #AD835B 0%, #D5BCA0 50%, #946E49 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gold-border-glow:hover {
+            border-color: #AD835B;
+            box-shadow: 0 10px 30px -10px rgba(173, 131, 91, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-premiumGold-50 text-premiumDark font-sans selection:bg-premiumGold-200 selection:text-premiumDark overflow-x-hidden">
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/56923764621?text=Hola%20Karla%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20tus%20servicios%20contables." 
+       target="_blank" 
+       rel="noopener noreferrer"
+       class="fixed bottom-6 right-6 z-50 flex items-center justify-center bg-[#25D366] hover:bg-[#20ba59] text-white p-4 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 group focus:outline-none focus:ring-4 focus:ring-green-300"
+       aria-label="Contactar a Karla por WhatsApp">
+        <i data-lucide="message-circle" class="w-7 h-7 fill-white stroke-none"></i>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap text-sm font-semibold pl-0 group-hover:pl-2">
+            Hablemos por WhatsApp
+        </span>
+    </a>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="fixed top-0 left-0 w-full z-40 transition-all duration-300 py-4 px-6 md:px-12" id="mainHeader">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <!-- Logotipo Premium de Karla -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-xl md:text-2xl font-bold tracking-wider text-premiumDark">KARLA ARANEDA</span>
+                <span class="text-[9px] tracking-[0.25em] text-premiumGold-600 font-semibold uppercase -mt-1">Asesorías Contables</span>
+            </a>
+
+            <!-- Acceso Directo de Contacto Rápido -->
+            <a href="https://wa.me/56923764621?text=Hola%20Karla%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20tus%20servicios%20contables." 
+               target="_blank"
+               rel="noopener noreferrer"
+               class="hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-premiumGold-300 text-sm font-medium hover:bg-premiumGold-100 hover:border-premiumGold-500 transition-all duration-300 text-premiumGold-700">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                Consulta Directa
+            </a>
+            
+            <a href="https://wa.me/56923764621?text=Hola%20Karla%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20tus%20servicios%20contables." 
+               target="_blank"
+               class="md:hidden flex items-center bg-premiumGold-100 hover:bg-premiumGold-200 text-premiumGold-700 p-2.5 rounded-full"
+               aria-label="Llamar directo">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Diseño Limpio, Tecnológico y Elegante sin dependencias de Fotos) -->
+    <section class="relative pt-24 pb-16 md:py-32 lg:py-36 px-6 md:px-12 flex items-center overflow-hidden min-h-screen">
+        <!-- Elementos decorativos abstractos de fondo sutiles -->
+        <div class="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-premiumRose-200/40 opacity-50 blur-3xl"></div>
+        <div class="absolute -bottom-40 -left-40 w-[500px] h-[500px] rounded-full bg-premiumGold-100/50 opacity-60 blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center relative z-10">
+            
+            <!-- Columna Izquierda: Propuesta de Valor y Copywriting Persuasivo -->
+            <div class="lg:col-span-7 flex flex-col justify-center text-left">
+                <!-- Distintivo Premium Sutil -->
+                <div class="inline-flex items-center gap-2 bg-premiumRose-100 border border-premiumRose-300/60 rounded-full px-4 py-1.5 self-start mb-6">
+                    <span class="w-1.5 h-1.5 rounded-full bg-premiumGold-500 animate-pulse"></span>
+                    <span class="text-xs uppercase tracking-widest font-semibold text-premiumGold-700">Aliada de Crecimiento</span>
+                </div>
+
+                <!-- Título Hero principal con tipografía Serif elegante -->
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light leading-tight text-premiumDark mb-6">
+                    Tu empresa merece tomar decisiones con <span class="italic font-normal text-premiumGold-500">tranquilidad financiera</span>
+                </h1>
+
+                <!-- Subtítulo Emocional / Neuroventas -->
+                <p class="text-base sm:text-lg md:text-xl text-premiumDark/80 font-light leading-relaxed max-w-2xl mb-8">
+                    Evita el desorden tributario y la incertidumbre en tus números. Te ofrezco un acompañamiento contable cercano, transparente y estratégico para que te enfoques en liderar tu negocio.
+                </p>
+
+                <!-- Beneficios Rápidos -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10 max-w-xl">
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-5 h-5 rounded-full bg-premiumGold-100 text-premiumGold-600">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </span>
+                        <span class="text-sm font-medium text-premiumDark/90">Impuestos y tributación al día</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-5 h-5 rounded-full bg-premiumGold-100 text-premiumGold-600">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </span>
+                        <span class="text-sm font-medium text-premiumDark/90">Comunicación directa y cercana</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-5 h-5 rounded-full bg-premiumGold-100 text-premiumGold-600">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </span>
+                        <span class="text-sm font-medium text-premiumDark/90">Reportes financieros claros</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center justify-center w-5 h-5 rounded-full bg-premiumGold-100 text-premiumGold-600">
+                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
+                        </span>
+                        <span class="text-sm font-medium text-premiumDark/90">Prevención de multas y riesgos</span>
+                    </div>
+                </div>
+
+                <!-- Botón de Conversión CTA Principal -->
+                <div class="flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                    <a href="https://wa.me/56923764621?text=Hola%20Karla%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20tus%20servicios%20contables." 
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-3 bg-premiumGold-500 hover:bg-premiumGold-600 text-white font-medium px-8 py-4 rounded-full shadow-lg hover:shadow-xl hover:shadow-premiumGold-500/10 transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 group">
+                        <span>Iniciar una Conversación</span>
+                        <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                    </a>
+                    
+                    <a href="#problema" 
+                       class="inline-flex items-center justify-center gap-2 text-sm font-medium text-premiumDark/70 hover:text-premiumGold-600 px-6 py-4 transition-colors">
+                        Saber más sobre el servicio
+                    </a>
+                </div>
+
+                <!-- Indicadores de Confianza -->
+                <div class="mt-12 pt-8 border-t border-premiumGold-200/60 flex flex-wrap items-center gap-6 text-xs text-premiumDark/60">
+                    <span class="flex items-center gap-1.5">
+                        <i data-lucide="shield-check" class="w-4.5 h-4.5 text-premiumGold-500"></i>
+                        Garantía de confidencialidad y ética
+                    </span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-premiumGold-300 hidden sm:block"></span>
+                    <span class="flex items-center gap-1.5">
+                        <i data-lucide="clock" class="w-4.5 h-4.5 text-premiumGold-500"></i>
+                        Acompañamiento los 365 días del año
+                    </span>
+                </div>
+            </div>
+
+            <!-- Columna Derecha: Dashboard Financiero Interactivo (Evita fotos rotas, 100% premium) -->
+            <div class="lg:col-span-5 relative flex justify-center items-center mt-8 lg:mt-0">
+                <!-- Marco Artístico Elegante de Fondo -->
+                <div class="absolute inset-4 border border-premiumGold-300 rounded-3xl -translate-x-4 translate-y-4 -z-10"></div>
+                
+                <!-- Dashboard de Control Premium -->
+                <div class="w-full max-w-sm sm:max-w-md bg-white border border-premiumGold-200 rounded-3xl p-6 sm:p-8 shadow-2xl relative overflow-hidden transition-all duration-500 hover:scale-[1.02]">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-premiumRose-100 rounded-full blur-2xl opacity-60"></div>
+                    
+                    <!-- Cabecera del Dashboard -->
+                    <div class="flex items-center justify-between pb-6 border-b border-premiumGold-100">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center">
+                                <i data-lucide="trending-up" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs text-premiumDark/50 font-semibold tracking-wider uppercase">Estado de Empresa</p>
+                                <p class="text-sm font-bold text-premiumDark">Consolidado Contable</p>
+                            </div>
+                        </div>
+                        <span class="bg-green-100 text-green-800 text-[10px] font-semibold px-2.5 py-1 rounded-full flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
+                            Al Día
+                        </span>
+                    </div>
+
+                    <!-- Métricas / Indicadores del Dashboard -->
+                    <div class="space-y-6 pt-6">
+                        <!-- Métrica 1 -->
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="font-medium text-premiumDark/70">Formulario 29 (Mensual)</span>
+                                <span class="font-bold text-premiumGold-600">Declarado y Optimizado</span>
+                            </div>
+                            <div class="w-full h-2 bg-premiumGold-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-premiumGold-500 rounded-full w-full"></div>
+                            </div>
+                        </div>
+
+                        <!-- Métrica 2 -->
+                        <div class="space-y-2">
+                            <div class="flex items-center justify-between text-xs">
+                                <span class="font-medium text-premiumDark/70">Cumplimiento Tributario Anual</span>
+                                <span class="font-bold text-green-600">Riesgo 0%</span>
+                            </div>
+                            <div class="w-full h-2 bg-premiumGold-100 rounded-full overflow-hidden">
+                                <div class="h-full bg-green-500 rounded-full w-full"></div>
+                            </div>
+                        </div>
+
+                        <!-- Tarjetas de Acceso de Control flotantes -->
+                        <div class="grid grid-cols-2 gap-3 pt-2">
+                            <div class="bg-premiumGold-50 p-4 rounded-2xl border border-premiumGold-100 text-center">
+                                <p class="text-[10px] text-premiumDark/40 font-bold uppercase tracking-wider">Flujo de Caja</p>
+                                <p class="text-lg font-serif font-bold text-premiumGold-600 mt-1">Ordenado</p>
+                            </div>
+                            <div class="bg-premiumGold-50 p-4 rounded-2xl border border-premiumGold-100 text-center">
+                                <p class="text-[10px] text-premiumDark/40 font-bold uppercase tracking-wider">Previred</p>
+                                <p class="text-lg font-serif font-bold text-premiumGold-600 mt-1">Al Día</p>
+                            </div>
+                        </div>
+
+                        <!-- Mensaje Informativo Sutil -->
+                        <div class="p-4 rounded-2xl bg-premiumRose-100/50 border border-premiumRose-200/50 flex items-start gap-3">
+                            <i data-lucide="info" class="w-4 h-4 text-premiumGold-600 shrink-0 mt-0.5"></i>
+                            <p class="text-[11px] text-premiumDark/70 leading-relaxed">
+                                Representación visual del orden financiero continuo que adquiere tu negocio al trabajar con un acompañamiento contable especializado.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN PROBLEMA: Identificación de Dolores (CRO & Psicología del Consumidor) -->
+    <section id="problema" class="py-20 md:py-28 px-6 md:px-12 bg-white relative">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Columna Izquierda: El Costo Oculto -->
+                <div class="lg:col-span-5 lg:sticky lg:top-28">
+                    <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">El Costo de No Tener Control</span>
+                    <h2 class="font-serif text-3xl md:text-4xl lg:text-5xl font-light text-premiumDark leading-tight mb-6">
+                        ¿Cómo te está afectando el <span class="italic">desorden contable</span> actual?
+                    </h2>
+                    <p class="text-base text-premiumDark/70 font-light leading-relaxed mb-6">
+                        Muchos dueños de negocios ven la contabilidad como un simple trámite obligatorio ante el Servicio de Impuestos Internos. Sin embargo, no contar con un control riguroso tiene costos muy profundos que frenan tu paz y crecimiento.
+                    </p>
+                    <p class="text-base text-premiumDark/70 font-light leading-relaxed">
+                        Sientes que trabajas incansablemente pero los números finales del mes siguen siendo una incógnita.
+                    </p>
+                </div>
+
+                <!-- Columna Derecha: Tarjetas de los Dolores -->
+                <div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Tarjeta Dolor 1 -->
+                    <div class="p-8 rounded-2xl border border-premiumGold-100 bg-premiumGold-50/50 hover:bg-premiumGold-50 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-6">
+                            <i data-lucide="alert-octagon" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-premiumDark mb-3">Multas e Impuestos Sorpresa</h3>
+                        <p class="text-sm text-premiumDark/70 leading-relaxed font-light">
+                            Errores u omisiones en las declaraciones mensuales que derivan en costosas notificaciones, multas o intereses acumulados innecesariamente.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Dolor 2 -->
+                    <div class="p-8 rounded-2xl border border-premiumGold-100 bg-premiumGold-50/50 hover:bg-premiumGold-50 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-6">
+                            <i data-lucide="clock-4" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-premiumDark mb-3">Pérdida Crítica de Tiempo</h3>
+                        <p class="text-sm text-premiumDark/70 leading-relaxed font-light">
+                            Pasar fines de semana enteros intentando ordenar facturas, boletas y conciliaciones bancarias en lugar de enfocarte en expandir tus ventas.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Dolor 3 -->
+                    <div class="p-8 rounded-2xl border border-premiumGold-100 bg-premiumGold-50/50 hover:bg-premiumGold-50 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-6">
+                            <i data-lucide="eye-off" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-premiumDark mb-3">Decisiones a Ciegas</h3>
+                        <p class="text-sm text-premiumDark/70 leading-relaxed font-light">
+                            No saber con exactitud cuánto estás ganando o gastando. El flujo de caja es un misterio que te impide realizar inversiones con certeza.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Dolor 4 -->
+                    <div class="p-8 rounded-2xl border border-premiumGold-100 bg-premiumGold-50/50 hover:bg-premiumGold-50 transition-all duration-300">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center mb-6">
+                            <i data-lucide="frown" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-semibold text-premiumDark mb-3">Incertidumbre y Preocupación</h3>
+                        <p class="text-sm text-premiumDark/70 leading-relaxed font-light">
+                            Esa incómoda sensación de "no saber si todo está correcto" que te acompaña cada vez que piensas en el cierre de año o en auditorías externas.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOLUCIÓN: La Transformación -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-premiumGold-50 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">La Alternativa</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light text-premiumDark mb-8 leading-tight">
+                Hagamos las cosas diferentes. <br>Recupera el <span class="italic text-premiumGold-500 font-normal">control y la calma</span>.
+            </h2>
+            <p class="text-lg text-premiumDark/80 font-light max-w-3xl mx-auto leading-relaxed mb-12">
+                Trabajar con una contabilidad ordenada no solo te evita problemas legales; te da la información necesaria para definir el rumbo de tu empresa y la paz mental para descansar los domingos.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                
+                <!-- Transformación 1 -->
+                <div class="glassmorphism p-8 rounded-3xl border border-white/60">
+                    <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-premiumDark mb-3">Claridad Absoluta</h3>
+                    <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                        Explicaciones en lenguaje humano, informes sencillos e información útil para tomar decisiones sin complicaciones técnicas.
+                    </p>
+                </div>
+
+                <!-- Transformación 2 -->
+                <div class="glassmorphism p-8 rounded-3xl border border-white/60">
+                    <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="compass" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-premiumDark mb-3">Acompañamiento Cercano</h3>
+                    <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                        No eres un número más en una planilla Excel. Estoy disponible para resolver tus dudas cuando se presenten, cara a cara.
+                    </p>
+                </div>
+
+                <!-- Transformación 3 -->
+                <div class="glassmorphism p-8 rounded-3xl border border-white/60">
+                    <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                        <i data-lucide="trending-up" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-premiumDark mb-3">Crecimiento Sostenible</h3>
+                    <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                        Con tus impuestos al día y tus costos claros, tienes bases sólidas para expandir tu negocio con total certeza.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN BENEFICIOS: Tarjetas de Servicios Integrales -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16 md:mb-20">
+                <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">Nuestros Servicios Integrales</span>
+                <h2 class="font-serif text-3xl md:text-5xl font-light text-premiumDark">
+                    Servicios diseñados para tu <span class="italic font-normal text-premiumGold-500">tranquilidad</span>
+                </h2>
+                <p class="text-sm md:text-base text-premiumDark/60 font-light mt-4">
+                    Soluciones contables, tributarias y administrativas de alto estándar adaptadas a las necesidades particulares de tu negocio en Chile.
+                </p>
+            </div>
+
+            <!-- Grid de Servicios con Hover elegante -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Servicio 1 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="file-text" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Cumplimiento Tributario F29</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            Cálculo y presentación mensual de tu Formulario 29 con absoluta precisión, maximizando beneficios y optimizando tu carga fiscal de forma legal.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Acompañamiento mensual</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Estados Financieros Claros</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            Elaboración de Balances de 8 Columnas y Estados de Resultados para que conozcas la verdadera salud económica de tu negocio mes a mes.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Información clave</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="users" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Gestión de Remuneraciones</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            Procesamiento de liquidaciones de sueldo, contratos, finiquitos y pago de cotizaciones previsionales mediante Previred para la tranquilidad de tu equipo.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Protección laboral</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="calculator" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Operación Renta</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            Preparación de balances y declaración anual de impuestos de primera categoría, declaraciones juradas (DDJJ) y optimización tributaria inteligente.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Tranquilidad anual</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Planificación de Impuestos</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            Asesorías personalizadas para estructurar legalmente tu negocio, optimizando el uso de franquicias tributarias existentes en la ley chilena.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Visión estratégica</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Servicio 6 -->
+                <div class="group border border-premiumGold-100 hover:border-premiumGold-300 p-8 rounded-3xl bg-premiumGold-50/20 hover:bg-white transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-premiumGold-50 text-premiumGold-600 flex items-center justify-center mb-6 group-hover:bg-premiumGold-500 group-hover:text-white transition-all duration-300">
+                            <i data-lucide="briefcase" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-premiumDark mb-3">Constitución & Formalización</h3>
+                        <p class="text-sm text-premiumDark/70 font-light leading-relaxed">
+                            ¿Empezando de cero? Te guío en todo el proceso de constitución en Tu Empresa en un Día, inicio de actividades ante el SII y patentes comerciales.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-premiumGold-100/60 flex items-center justify-between text-xs font-semibold text-premiumGold-600">
+                        <span>Desde el inicio</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ¿POR QUÉ ELEGIR A KARLA? (Propuesta de Valor de Alianza Estratégica) -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-premiumGold-50 relative">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Mensaje de Valor Diferencial -->
+                <div class="lg:col-span-6">
+                    <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">La Diferencia</span>
+                    <h2 class="font-serif text-3xl md:text-5xl font-light text-premiumDark leading-tight mb-6">
+                        No soy una contadora tradicional, soy tu <span class="italic text-premiumGold-500 font-normal">aliada estratégica</span>
+                    </h2>
+                    <p class="text-base text-premiumDark/70 font-light leading-relaxed mb-6">
+                        Las oficinas de contabilidad masivas suelen tratar a los clientes como simples registros en una base de datos, respondiendo con retraso y enviando reportes genéricos incomprensibles.
+                    </p>
+                    <p class="text-base text-premiumDark/70 font-light leading-relaxed mb-8">
+                        Mi modelo se basa en la **atención directa y personalizada**. Trabajo contigo codo a codo para comprender la realidad de tu rubro y proteger tus finanzas.
+                    </p>
+
+                    <!-- Lista de Compromisos con iconos sutiles -->
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-3">
+                            <span class="mt-1 flex items-center justify-center w-5 h-5 rounded-full bg-premiumRose-200 text-premiumGold-700">
+                                <i data-lucide="heart" class="w-3 h-3 fill-current"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-premiumDark text-sm">Disponibilidad & Comunicación Cercana</h4>
+                                <p class="text-xs text-premiumDark/60 mt-0.5 font-light">Respuestas oportunas, explicadas de forma sencilla sin enredos ni tecnicismos.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="mt-1 flex items-center justify-center w-5 h-5 rounded-full bg-premiumRose-200 text-premiumGold-700">
+                                <i data-lucide="eye" class="w-3 h-3"></i>
+                            </span>
+                            <div>
+                                <h4 class="font-bold text-premiumDark text-sm">Transparencia de Datos</h4>
+                                <p class="text-xs text-premiumDark/60 mt-0.5 font-light">Conoce detalladamente la situación económica de tu empresa con reportes siempre legibles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta de Enfoque Personal con Monograma Elegante (KA) -->
+                <div class="lg:col-span-6 lg:pl-10">
+                    <div class="bg-white p-8 md:p-12 rounded-3xl shadow-xl border border-premiumGold-100 flex flex-col justify-between">
+                        <div class="mb-8">
+                            <span class="text-[10px] uppercase tracking-[0.2em] font-bold text-premiumGold-500">Un Mensaje de Karla</span>
+                            <blockquote class="font-serif text-lg md:text-xl italic text-premiumDark/80 leading-relaxed mt-4">
+                                "Mi objetivo es simplificar la vida del dueño de negocio. La contabilidad y los impuestos no deben ser un motivo de insomnio o desvelo, sino una herramienta sólida y estructurada para planificar el crecimiento."
+                            </blockquote>
+                        </div>
+                        
+                        <!-- Monograma "KA" con gradiente dorado de alta gama -->
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-gradient-to-tr from-premiumGold-600 to-premiumGold-400 flex items-center justify-center text-white font-serif font-bold text-base shadow-md">
+                                KA
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-premiumDark">Karla Araneda</p>
+                                <p class="text-xs text-premiumDark/60">Contadora General y Asesora de Negocios</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN CÓMO FUNCIONA: El Proceso Simple -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-white">
+        <div class="max-w-6xl mx-auto">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">El Camino Hacia la Tranquilidad</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-light text-premiumDark">
+                    Un proceso claro en <span class="italic font-normal text-premiumGold-500">4 simples pasos</span>
+                </h2>
+                <p class="text-sm text-premiumDark/60 font-light mt-4">
+                    Comenzar a trabajar bajo orden y claridad es sumamente ágil, seguro y cómodo para ti.
+                </p>
+            </div>
+
+            <!-- Pasos en Tarjetas -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                
+                <!-- Paso 1 -->
+                <div class="relative group">
+                    <div class="bg-premiumGold-50 p-8 rounded-3xl border border-premiumGold-100 transition-all duration-300 group-hover:bg-premiumGold-100/40 relative">
+                        <span class="absolute top-4 right-4 font-serif text-4xl font-light text-premiumGold-300">01</span>
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                            <i data-lucide="message-square" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-premiumDark mb-2">Contacto Inicial</h3>
+                        <p class="text-xs text-premiumDark/70 leading-relaxed font-light">
+                            Haces clic en nuestro botón de WhatsApp y me escribes. Responderé tus primeras dudas de forma inmediata.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="relative group">
+                    <div class="bg-premiumGold-50 p-8 rounded-3xl border border-premiumGold-100 transition-all duration-300 group-hover:bg-premiumGold-100/40 relative">
+                        <span class="absolute top-4 right-4 font-serif text-4xl font-light text-premiumGold-300">02</span>
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                            <i data-lucide="clipboard-check" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-premiumDark mb-2">Diagnóstico Gratuito</h3>
+                        <p class="text-xs text-premiumDark/70 leading-relaxed font-light">
+                            Revisamos la situación actual, el régimen tributario y el estado de tu empresa ante el SII.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="relative group">
+                    <div class="bg-premiumGold-50 p-8 rounded-3xl border border-premiumGold-100 transition-all duration-300 group-hover:bg-premiumGold-100/40 relative">
+                        <span class="absolute top-4 right-4 font-serif text-4xl font-light text-premiumGold-300">03</span>
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                            <i data-lucide="file-key-2" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-premiumDark mb-2">Plan a la Medida</h3>
+                        <p class="text-xs text-premiumDark/70 leading-relaxed font-light">
+                            Te presento una propuesta clara que cubre tus obligaciones contables sin cobrarte por cosas que no requieres.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="relative group">
+                    <div class="bg-premiumGold-50 p-8 rounded-3xl border border-premiumGold-100 transition-all duration-300 group-hover:bg-premiumGold-100/40 relative">
+                        <span class="absolute top-4 right-4 font-serif text-4xl font-light text-premiumGold-300">04</span>
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-500 text-white flex items-center justify-center mb-6">
+                            <i data-lucide="shield" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-bold text-lg text-premiumDark mb-2">Acompañamiento</h3>
+                        <p class="text-xs text-premiumDark/70 leading-relaxed font-light">
+                            Asumo el control de tus procesos contables. Tú descansas mientras mantengo tu negocio al día.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- AUTODIAGNÓSTICO INTERACTIVO (Lead Magnet de Alta Conversión) -->
+    <section class="py-20 md:py-24 px-6 md:px-12 bg-premiumGold-100/50">
+        <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-premiumGold-200 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-premiumRose-100/50 rounded-full blur-2xl"></div>
+
+            <div class="text-center max-w-2xl mx-auto mb-8">
+                <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500">Herramienta Gratuita</span>
+                <h3 class="font-serif text-2xl md:text-3xl font-light text-premiumDark mt-2">
+                    Autodiagnóstico Express de tu Negocio
+                </h3>
+                <p class="text-xs text-premiumDark/60 mt-2">
+                    Responde estas 3 preguntas de opción múltiple para descubrir si tu empresa necesita estructurar y ordenar su contabilidad actual.
+                </p>
+            </div>
+
+            <!-- Contenedor del Cuestionario -->
+            <div id="quiz-container" class="space-y-6">
+                <!-- Pregunta 1 -->
+                <div class="quiz-step" data-step="1">
+                    <p class="font-semibold text-premiumDark text-base mb-4">1. ¿Sabes con exactitud tu margen real de utilidades al final de cada mes?</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button onclick="selectAnswer(1, 'si')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">Sí, lo tengo súper claro</button>
+                        <button onclick="selectAnswer(1, 'no')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">Tengo una idea aproximada</button>
+                        <button onclick="selectAnswer(1, 'grave')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">No, no lo sé con certeza</button>
+                    </div>
+                </div>
+
+                <!-- Pregunta 2 -->
+                <div class="quiz-step hidden" data-step="2">
+                    <p class="font-semibold text-premiumDark text-base mb-4">2. ¿Cómo manejas tus obligaciones de Impuestos Mensuales (Formulario 29)?</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button onclick="selectAnswer(2, 'si')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">Siempre al día y en orden</button>
+                        <button onclick="selectAnswer(2, 'no')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">A veces tengo atrasos o multas</button>
+                        <button onclick="selectAnswer(2, 'grave')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">No sé si estoy cumpliendo bien</button>
+                    </div>
+                </div>
+
+                <!-- Pregunta 3 -->
+                <div class="quiz-step hidden" data-step="3">
+                    <p class="font-semibold text-premiumDark text-base mb-4">3. ¿Qué tan disponible está tu contador o contadora actual para aclarar tus dudas?</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <button onclick="selectAnswer(3, 'si')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">Siempre me atiende rápido</button>
+                        <button onclick="selectAnswer(3, 'no')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">Demora días en responder</button>
+                        <button onclick="selectAnswer(3, 'grave')" class="py-3.5 px-4 rounded-xl border border-premiumGold-200 text-sm hover:bg-premiumGold-50 hover:border-premiumGold-400 transition-all text-left focus:outline-none">No tengo acompañamiento</button>
+                    </div>
+                </div>
+
+                <!-- Resultados del Diagnóstico -->
+                <div id="quiz-result" class="hidden text-center space-y-6 pt-4">
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-premiumRose-100 text-premiumGold-500 mb-2">
+                        <i data-lucide="award" class="w-8 h-8"></i>
+                    </div>
+                    <h4 class="font-serif text-xl md:text-2xl font-bold text-premiumDark" id="result-title">Diagnóstico Completado</h4>
+                    <p class="text-sm text-premiumDark/70 max-w-lg mx-auto leading-relaxed font-light" id="result-text">
+                        Hemos analizado tus respuestas y tienes un alto potencial de optimización en tu estructura contable para prevenir multas ante el SII.
+                    </p>
+                    <div class="pt-4">
+                        <a id="whatsapp-diagnostic-link" 
+                           href="https://wa.me/56923764621?text=Hola%20Karla%2C%20acabo%20de%20hacer%20el%20autodiagn%C3%B3stico%20contable%20en%20tu%20sitio%20web%20y%20me%20gustar%C3%ADa%20conversar%20mis%20resultados." 
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center justify-center gap-3 bg-premiumGold-500 hover:bg-premiumGold-600 text-white font-medium px-8 py-3.5 rounded-full shadow-md hover:shadow-lg transition-all duration-300">
+                            <span>Solicitar Diagnóstico Detallado Gratis</span>
+                            <i data-lucide="message-circle" class="w-4 h-4 fill-white stroke-none"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicadores visuales de progreso del Quiz -->
+            <div class="flex justify-center gap-2 mt-8" id="quiz-dots">
+                <span class="w-2.5 h-2.5 rounded-full bg-premiumGold-500 transition-all duration-300" data-dot="1"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-premiumGold-200 transition-all duration-300" data-dot="2"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-premiumGold-200 transition-all duration-300" data-dot="3"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS (Estructura Premium Preparada para Incorporación Futura) -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-3 block">Casos de Éxito</span>
+                    <h2 class="font-serif text-3xl md:text-5xl font-light text-premiumDark">
+                        La voz de quienes <span class="italic font-normal text-premiumGold-500">confían en Karla</span>
+                    </h2>
+                </div>
+                <p class="text-xs md:text-sm text-premiumDark/50 font-light mt-4 md:mt-0 max-w-sm">
+                    Espacios reservados de testimonios listos para integrar una vez apruebes el despliegue del sitio en tu dominio propio.
+                </p>
+            </div>
+
+            <!-- Tarjetas de Testimonios Modernas (Placeholders con estructura de alta conversión) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Testimonio 1 -->
+                <div class="bg-premiumGold-50/50 p-8 rounded-3xl border border-premiumGold-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-premiumGold-500 mb-6">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm italic text-premiumDark/80 leading-relaxed mb-6 font-light">
+                            "Antes de contratar a Karla, sentía un constante estrés por el Formulario 29 mensual. Ahora tengo un orden absoluto y sé con precisión la liquidez real de mi negocio."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-premiumGold-200/40">
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-200 flex items-center justify-center text-premiumGold-700 font-bold text-xs uppercase">
+                            PE
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-premiumDark">Patricia E. (Empresaria)</p>
+                            <p class="text-[10px] text-premiumDark/50">Rubro Importaciones / Comercio</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="bg-premiumGold-50/50 p-8 rounded-3xl border border-premiumGold-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-premiumGold-500 mb-6">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm italic text-premiumDark/80 leading-relaxed mb-6 font-light">
+                            "Lo mejor de Karla es que te explica todo en lenguaje simple, sin enredos. Su compromiso con el crecimiento de mi empresa se nota en la rapidez de su atención."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-premiumGold-200/40">
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-200 flex items-center justify-center text-premiumGold-700 font-bold text-xs uppercase">
+                            MA
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-premiumDark">Mauricio A. (Emprendedor)</p>
+                            <p class="text-[10px] text-premiumDark/50">Servicios Digitales & Logística</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="bg-premiumGold-50/50 p-8 rounded-3xl border border-premiumGold-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-1 text-premiumGold-500 mb-6">
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        </div>
+                        <p class="text-sm italic text-premiumDark/80 leading-relaxed mb-6 font-light">
+                            "La gestión de las imposiciones y liquidaciones de sueldo de mi equipo solía ser confusa. Delegarlo en Karla me devolvió el tiempo y la paz para seguir creciendo."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-premiumGold-200/40">
+                        <div class="w-10 h-10 rounded-full bg-premiumGold-200 flex items-center justify-center text-premiumGold-700 font-bold text-xs uppercase">
+                            CL
+                        </div>
+                        <div>
+                            <p class="text-xs font-bold text-premiumDark">Carolina L. (Fundadora)</p>
+                            <p class="text-[10px] text-premiumDark/50">Rubro Gastronomía & Cafetería</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN CTA FINAL: Cierre Emocional de Conversión Directa -->
+    <section class="py-20 md:py-28 px-6 md:px-12 bg-premiumGold-50 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-br from-premiumRose-100/40 via-transparent to-premiumGold-200/30"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <span class="text-xs uppercase tracking-widest font-bold text-premiumGold-500 mb-4 block">Es Hora de Dar el Siguiente Paso</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light text-premiumDark mb-6 leading-tight">
+                ¿Listo para experimentar la verdadera <span class="italic font-normal text-premiumGold-500">tranquilidad contable</span>?
+            </h2>
+            <p class="text-sm md:text-base text-premiumDark/70 font-light max-w-2xl mx-auto leading-relaxed mb-10">
+                Agenda un diagnóstico inicial gratuito por WhatsApp. Conversemos en confianza sobre la situación actual de tu empresa, tus desafíos y cómo estructurar un plan contable de alto nivel para tu negocio.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="https://wa.me/56923764621?text=Hola%20Karla%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20tus%20servicios%20contables." 
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-premiumGold-500 hover:bg-premiumGold-600 text-white font-medium px-8 py-4 rounded-full shadow-lg transition-all duration-300">
+                    <span>Escríbeme por WhatsApp</span>
+                    <i data-lucide="message-circle" class="w-5 h-5 fill-white stroke-none"></i>
+                </a>
+                
+                <span class="text-xs text-premiumDark/50">O escríbeme directamente a: <strong class="text-premiumDark">+56 9 2376 4621</strong></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER: Datos de Contacto Formales y SEO Local -->
+    <footer class="bg-premiumDark text-white py-12 md:py-16 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 md:gap-12 pb-12 border-b border-white/10">
+            
+            <!-- Columna 1: Logotipo y Propósito -->
+            <div class="md:col-span-2 space-y-4">
+                <h4 class="font-serif text-2xl font-bold tracking-wider">KARLA ARANEDA</h4>
+                <p class="text-xs uppercase tracking-[0.25em] text-premiumGold-300 font-semibold -mt-2">Asesorías Contables</p>
+                <p class="text-xs text-white/50 leading-relaxed font-light max-w-sm pt-2">
+                    Servicios contables, tributarios y de administración financiera para empresas y pymes en Chile. Un enfoque humano, ético y transparente diseñado para tu crecimiento sostenible.
+                </p>
+            </div>
+
+            <!-- Columna 2: Enlaces de Acciones -->
+            <div class="space-y-3">
+                <h5 class="text-xs uppercase tracking-widest font-bold text-premiumGold-300">Servicios</h5>
+                <ul class="space-y-2 text-xs text-white/60 font-light">
+                    <li><a href="#" class="hover:text-white transition-colors">Impuestos Mensuales F29</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Remuneraciones & Previred</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Balance Mensual y Balances de 8 Columnas</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Operación Renta anual</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Información de Contacto -->
+            <div class="space-y-3">
+                <h5 class="text-xs uppercase tracking-widest font-bold text-premiumGold-300">Contacto Directo</h5>
+                <ul class="space-y-2 text-xs text-white/60 font-light">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-3.5 h-3.5 text-premiumGold-300"></i>
+                        <span>+56 9 2376 4621</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="mail" class="w-3.5 h-3.5 text-premiumGold-300"></i>
+                        <span>contacto@karlaaraneda.cl</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-premiumGold-300"></i>
+                        <span>Santiago, Chile</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Copyright y Crédito Técnico -->
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-white/40 font-light gap-4">
+            <p>&copy; 2026 Karla Araneda Asesorías Contables. Todos los derechos reservados.</p>
+            <p>Diseño Web Premium optimizado para CRO & Psicología de Conversión.</p>
+        </div>
+    </footer>
+
+    <!-- LOGICA DE COMPORTAMIENTO Y COMPONENTES DINÁMICOS -->
+    <script>
+        // Inicializar Iconos Lucide
+        lucide.createIcons();
+
+        // Comportamiento del Header en scroll
+        const header = document.getElementById('mainHeader');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                header.classList.add('glassmorphism', 'shadow-md', 'py-3');
+                header.classList.remove('py-4');
+            } else {
+                header.classList.remove('glassmorphism', 'shadow-md', 'py-3');
+                header.classList.add('py-4');
+            }
+        });
+
+        // Lógica de funcionamiento del Lead Magnet (Autodiagnóstico Express)
+        let quizAnswers = { 1: '', 2: '', 3: '' };
+
+        function selectAnswer(step, answerValue) {
+            quizAnswers[step] = answerValue;
+            
+            if (step < 3) {
+                document.querySelector(`[data-step="${step}"]`).classList.add('hidden');
+                document.querySelector(`[data-step="${step + 1}"]`).classList.remove('hidden');
+                updateQuizDots(step + 1);
+            } else {
+                document.querySelector(`[data-step="3"]`).classList.add('hidden');
+                document.getElementById('quiz-dots').classList.add('hidden');
+                renderQuizResults();
+            }
+        }
+
+        function updateQuizDots(activeStep) {
+            document.querySelectorAll('[data-dot]').forEach(dot => {
+                const stepNum = parseInt(dot.getAttribute('data-dot'));
+                if (stepNum === activeStep) {
+                    dot.className = "w-2.5 h-2.5 rounded-full bg-premiumGold-500 transition-all duration-300";
+                } else if (stepNum < activeStep) {
+                    dot.className = "w-2.5 h-2.5 rounded-full bg-premiumGold-300 transition-all duration-300";
+                } else {
+                    dot.className = "w-2.5 h-2.5 rounded-full bg-premiumGold-200 transition-all duration-300";
+                }
+            });
+        }
+
+        function renderQuizResults() {
+            const resultBox = document.getElementById('quiz-result');
+            const resultTitle = document.getElementById('result-title');
+            const resultText = document.getElementById('result-text');
+            const whatsappLink = document.getElementById('whatsapp-diagnostic-link');
+            
+            resultBox.classList.remove('hidden');
+            
+            const isCritical = Object.values(quizAnswers).includes('grave');
+            const isMedium = Object.values(quizAnswers).includes('no');
+
+            let customMessage = "";
+            
+            if (isCritical) {
+                resultTitle.innerHTML = "Diagnóstico: ¡Vulnerabilidad Contable Activa!";
+                resultText.innerHTML = "Tus respuestas sugieren que tu empresa presenta focos de desorden administrativo que pueden derivar en costosas multas con el SII. Te sugiero tomar acción inmediata para proteger tu patrimonio corporativo.";
+                customMessage = "Hola Karla, acabo de realizar el autodiagnóstico contable y obtuve un resultado Crítico. Me urge recibir tu asesoría para ordenar mis procesos contables.";
+            } else if (isMedium) {
+                resultTitle.innerHTML = "Diagnóstico: Requiere Optimización y Monitoreo";
+                resultText.innerHTML = "Estás gestionando bien tus bases principales, pero presentas debilidades en la claridad de tus números o el tiempo de respuesta. Delegar tu contabilidad te permitirá ahorrar tiempo valioso y ganar absoluta tranquilidad.";
+                customMessage = "Hola Karla, completé el test express de tu sitio y obtuve un resultado de Optimización. Me interesa conocer cómo puedes ayudarme a estructurar mi balance mensual.";
+            } else {
+                resultTitle.innerHTML = "Diagnóstico: Estructura Financiera Saludable";
+                resultText.innerHTML = "¡Excelente trabajo! Tienes tus procesos principales ordenados. Sin embargo, delegar tareas operativas como las liquidaciones o la planificación tributaria avanzada puede liberar espacio en tu agenda para tu plan de crecimiento.";
+                customMessage = "Hola Karla, hice el autodiagnóstico y obtuve un resultado Saludable. Me gustaría conversar contigo para ver cómo podemos delegar mis procesos bajo tu acompañamiento premium.";
+            }
+
+            whatsappLink.href = `https://wa.me/56923764621?text=${encodeURIComponent(customMessage)}`;
+        }
+    </script>
+</body>
+</html>
